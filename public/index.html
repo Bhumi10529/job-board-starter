@@ -1,0 +1,133 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Board | Find Your Next Opportunity</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f5f7fb;
+        color: #1f2937;
+      }
+
+      main {
+        max-width: 850px;
+        margin: 40px auto;
+        padding: 20px;
+      }
+
+      h1 {
+        color: #172554;
+        margin-bottom: 8px;
+      }
+
+      .subtitle {
+        color: #64748b;
+        margin-bottom: 30px;
+      }
+
+      h2 {
+        margin-top: 35px;
+        color: #1e293b;
+      }
+
+      input {
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        font-size: 16px;
+        background: white;
+      }
+
+      ul {
+        padding: 0;
+      }
+
+      li {
+        list-style: none;
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        margin: 12px 0;
+        padding: 16px;
+      }
+
+      button {
+        padding: 9px 16px;
+        border: none;
+        border-radius: 7px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      button:hover {
+        opacity: 0.88;
+      }
+
+      .save-btn {
+        background: #2563eb;
+        color: white;
+        margin-top: 12px;
+      }
+
+      .remove-btn {
+        background: #fee2e2;
+        color: #b91c1c;
+        margin-top: 12px;
+      }
+
+      .empty-message {
+        color: #64748b;
+        background: white;
+        padding: 18px;
+        border-radius: 8px;
+        border: 1px dashed #cbd5e1;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          margin: 15px auto;
+          padding: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <h1>Job Board</h1>
+      <p class="subtitle">
+        Discover opportunities and save jobs you like.
+      </p>
+
+      <section>
+        <h2>Available Jobs</h2>
+        <input
+          id="search"
+          placeholder="Search by title, company or place"
+        />
+        <ul id="jobs"></ul>
+      </section>
+
+      <section>
+        <h2>Saved Jobs</h2>
+        <ul id="saved-jobs"></ul>
+        <p id="saved-empty" class="empty-message">
+          No saved jobs yet. Save a job to see it here.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
