@@ -7,10 +7,10 @@ companies are not real.
 
 You need Node 20 or newer. There are no packages to install.
 
-```
+
 npm start      # then open http://localhost:3000
 npm test       # runs the tests in test/
-```
+
 
 ## What is here
 
